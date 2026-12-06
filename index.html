@@ -1,0 +1,878 @@
+<!doctype html>
+
+<html lang="gl">
+	<head>
+		<meta charset="utf-8" />
+		<meta content="width=device-width,initial-scale=1" name="viewport" />
+		<title>NEXORA · Desenvolvemento e mantemento web en A Coruña</title>
+		<meta
+			content="Deseño, desenvolvemento e mantemento de páxinas web para negocios de A Coruña e arredores. Webs desde 250 € e mantemento opcional desde 20 €/mes, máis IVE."
+			name="description"
+		/>
+		<link href="assets/img/favicon.png" rel="icon" />
+		<link href="css/style.css" rel="stylesheet" />
+		<script type="application/ld+json">
+			{
+				"@context": "https://schema.org",
+				"@type": "ProfessionalService",
+				"name": "NEXORA",
+				"description": "Deseño, desenvolvemento e mantemento de páxinas web para negocios de A Coruña e arredores.",
+				"areaServed": {
+					"@type": "City",
+					"name": "A Coruña"
+				},
+				"founder": {
+					"@type": "Person",
+					"name": "Gabriel"
+				},
+				"email": "gabriel.v.a.dev@gmail.com",
+				"telephone": "+34623262118",
+				"inLanguage": "gl"
+			}
+		</script>
+	</head>
+	<body>
+		<!-- Imagen de fondo de toda la página -->
+		<div class="fondo"></div>
+		<!-- Cabecera: solo el logotipo -->
+		<header class="cabecera">
+			<div class="contenedor">
+				<a
+					aria-label="NEXORA, inicio"
+					class="marca"
+					data-i18n-attr="aria-label:cabecera.1.aria-label"
+					href="#inicio"
+				>
+					<img alt="" src="assets/img/nexora-icono.png" />
+					<img
+						alt="NEXORA"
+						class="marca-nombre"
+						data-i18n-attr="alt:cabecera.2.alt"
+						src="assets/img/nexora-nombre.png"
+					/>
+				</a>
+				<!-- Selector de idioma -->
+				<div class="idioma">
+					<button
+						type="button"
+						class="idioma-boton"
+						aria-haspopup="listbox"
+						aria-expanded="false"
+						aria-controls="idioma-lista"
+						aria-label="Idioma"
+						data-i18n-attr="aria-label:cabecera.idioma"
+					>
+						<img class="bandera" src="assets/flags/gl.svg" alt="" width="26" height="18" />
+						<span class="idioma-codigo">GL</span>
+						<svg class="idioma-flecha" viewBox="0 0 24 24" aria-hidden="true">
+							<path d="M6 9l6 6l6-6" />
+						</svg>
+					</button>
+					<ul class="idioma-lista" id="idioma-lista" role="listbox" hidden>
+						<li role="option" data-idioma="gl" aria-selected="true" tabindex="-1">
+							<img class="bandera" src="assets/flags/gl.svg" alt="" width="26" height="18" />Galego
+						</li>
+						<li role="option" data-idioma="es" aria-selected="false" tabindex="-1">
+							<img
+								class="bandera"
+								src="assets/flags/es.svg"
+								alt=""
+								width="26"
+								height="18"
+							/>Castellano
+						</li>
+						<li role="option" data-idioma="en" aria-selected="false" tabindex="-1">
+							<img class="bandera" src="assets/flags/en.svg" alt="" width="26" height="18" />English
+						</li>
+						<li role="option" data-idioma="pt" aria-selected="false" tabindex="-1">
+							<img
+								class="bandera"
+								src="assets/flags/pt.svg"
+								alt=""
+								width="26"
+								height="18"
+							/>Português
+						</li>
+					</ul>
+				</div>
+			</div>
+		</header>
+		<main>
+			<!-- Portada -->
+			<section class="portada" id="inicio">
+				<!-- Luz que sigue al cursor (solo en la portada) -->
+				<div class="fondo-luz"></div>
+				<div class="contenedor">
+					<div class="portada-texto">
+						<p class="antetitulo" data-i18n="inicio.1">
+							Desenvolvemento web en A Coruña e arredores
+						</p>
+						<h1 data-i18n="inicio.2">Unha web que fai <em>soar o teu teléfono.</em></h1>
+						<p data-i18n="inicio.3">
+							Creamos e mantemos páxinas web para que os negocios da zona se expliquen mellor e
+							reciban consultas, orzamentos e reservas.
+						</p>
+						<a class="boton" data-i18n="inicio.4" href="#contacto">Pedir unha reunión</a>
+						<a class="boton boton-borde" data-i18n="inicio.5" href="#trabajos">Ver proxectos ↓</a>
+						<ul class="ventajas">
+							<li data-i18n="inicio.6">Prezo pechado por proxecto</li>
+							<li data-i18n="inicio.7">Pensada para móbil</li>
+							<li data-i18n="inicio.8">Mantemento opcional</li>
+						</ul>
+					</div>
+				</div>
+			</section>
+			<!-- Presentación: quién soy -->
+			<section class="presentacion" id="quien-soy">
+				<div class="contenedor presentacion-rejilla">
+					<div class="aparece">
+						<p class="antetitulo" data-i18n="quien-soy.1">Quen son</p>
+						<h2 data-i18n="quien-soy.2">Ola, son <em>Gabriel.</em></h2>
+						<p data-i18n="quien-soy.3">
+							Creo e mantenho webs para negocios de A Coruña e arredores.
+						</p>
+						<ul class="presentacion-puntos">
+							<li data-i18n="quien-soy.4">O teu negocio é a miña prioridade</li>
+							<li data-i18n="quien-soy.5">Trato directo, de ti a ti e sen intermediarios</li>
+							<li data-i18n="quien-soy.6">Webs feitas con HTML, CSS, JavaScript e React</li>
+							<li data-i18n="quien-soy.7">Acompáñoche antes, durante e despois de publicar</li>
+							<li data-i18n="quien-soy.8">O teu dominio e o teu aloxamento son sempre teus</li>
+						</ul>
+						<a class="boton boton-claro" data-i18n="quien-soy.9" href="#contacto"
+							>Cóntame o teu proxecto</a
+						>
+					</div>
+					<div class="presentacion-tarjeta aparece">
+						<img
+							alt="Gabriel, desenvolvedor web de NEXORA en A Coruña"
+							class="presentacion-foto"
+							data-i18n-attr="alt:quien-soy.10.alt"
+							height="720"
+							src="assets/img/gabriel.webp"
+							width="720"
+						/>
+						<div class="presentacion-pie">
+							<p data-i18n="quien-soy.11">Gabriel · Desenvolvedor web</p>
+							<span data-i18n="quien-soy.12">Desenvolvemento e mantemento web · A Coruña</span>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- Servicios -->
+			<section class="servicios" id="servicios">
+				<div class="contenedor">
+					<p class="antetitulo" data-i18n="servicios.1">Servizos</p>
+					<h2 class="aparece" data-i18n="servicios.2">A túa web, da idea <em>ao día a día.</em></h2>
+					<div class="servicios-lista">
+						<div class="servicio">
+							<span>01</span>
+							<h3 data-i18n="servicios.3">Desenvolvemento web</h3>
+							<p data-i18n="servicios.4">
+								Webs de presentación, profesionais e avanzadas, creadas con HTML, CSS, JavaScript e
+								React.
+							</p>
+						</div>
+						<div class="servicio">
+							<span>02</span>
+							<h3 data-i18n="servicios.5">SEO básico e local</h3>
+							<p data-i18n="servicios.6">
+								Estrutura e textos preparados para que os buscadores entendan que fas e onde.
+								Segundo o plan.
+							</p>
+						</div>
+						<div class="servicio">
+							<span>03</span>
+							<h3 data-i18n="servicios.7">Mantemento web</h3>
+							<p data-i18n="servicios.8">
+								Opcional e con cota mensual: supervisión, comprobacións e revisións segundo o plan.
+							</p>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- Trabajos: para añadir otro, copia un bloque <article class="proyecto"> -->
+			<section class="trabajos" id="trabajos">
+				<div class="fijado">
+					<div class="contenedor trabajos-cabecera">
+						<h2 data-i18n="trabajos.1">Proxectos<br /><em>xa creados.</em></h2>
+						<p data-i18n="trabajos.2">
+							Proxectos distintos cunha mesma intención: que cada negocio se explique mellor e
+							reciba máis contactos.
+						</p>
+					</div>
+					<div class="trabajos-fila">
+						<article class="proyecto">
+							<div class="proyecto-captura">
+								<!-- Copia desenfocada de la misma captura, como fondo de la tarjeta -->
+								<img
+									alt=""
+									aria-hidden="true"
+									class="proyecto-fondo"
+									src="assets/img/trabajos/psicologia.webp"
+								/>
+								<img
+									alt="Portada da web dunha psicóloga en A Coruña"
+									class="proyecto-imagen"
+									data-i18n-attr="alt:trabajos.3.alt"
+									src="assets/img/trabajos/psicologia.webp"
+								/>
+							</div>
+							<div class="proyecto-datos">
+								<div>
+									<p class="proyecto-sector" data-i18n="trabajos.4">Saúde · Psicoloxía</p>
+									<h3 data-i18n="trabajos.5">Psicóloga en A Coruña</h3>
+								</div>
+								<p data-i18n="trabajos.6">
+									Deseño sereno e claro, coa información da consulta á vista e a cita nun toque.
+								</p>
+							</div>
+						</article>
+						<article class="proyecto">
+							<div class="proyecto-captura">
+								<!-- Copia desenfocada de la misma captura, como fondo de la tarjeta -->
+								<img
+									alt=""
+									aria-hidden="true"
+									class="proyecto-fondo"
+									src="assets/img/trabajos/magg.webp"
+								/>
+								<img
+									alt="Portada da web de MAGG, casas de madeira"
+									class="proyecto-imagen"
+									data-i18n-attr="alt:trabajos.7.alt"
+									src="assets/img/trabajos/magg.webp"
+								/>
+							</div>
+							<div class="proyecto-datos">
+								<div>
+									<p class="proyecto-sector" data-i18n="trabajos.8">
+										Construción · Casas de madeira
+									</p>
+									<h3>MAGG</h3>
+								</div>
+								<p data-i18n="trabajos.9">
+									Portada a pantalla completa que mostra a vivenda e convida a comezar un proxecto.
+								</p>
+							</div>
+						</article>
+					</div>
+					<div class="contenedor recorrido">
+						<span class="recorrido-contador">01 / 02</span>
+						<div class="progreso"><i class="progreso-relleno"></i></div>
+					</div>
+				</div>
+			</section>
+			<!-- Proceso: mapa mental que se recorre con el desplazamiento -->
+			<section class="proceso">
+				<div class="proceso-escena">
+					<div class="contenedor proceso-titulo">
+						<p class="antetitulo" data-i18n="proceso.1">O noso método</p>
+						<h2 data-i18n="proceso.2">Como <em>traballamos.</em></h2>
+					</div>
+					<!-- Indicador del paso actual -->
+					<ol aria-hidden="true" class="mapa-indice">
+						<li data-i18n="proceso.3">Deseño</li>
+						<li data-i18n="proceso.4">SEO</li>
+						<li data-i18n="proceso.5">Mantemento</li>
+						<li data-i18n="proceso.6">Contactos</li>
+					</ol>
+					<div class="mapa">
+						<svg aria-hidden="true" class="mapa-lineas" viewbox="0 0 1400 900">
+							<defs>
+								<radialgradient id="halo">
+									<stop offset="0" stop-color="#dffcff" stop-opacity="0.9"></stop>
+									<stop offset="0.18" stop-color="#2ee0e6" stop-opacity="0.55"></stop>
+									<stop offset="1" stop-color="#2ee0e6" stop-opacity="0"></stop>
+								</radialgradient>
+							</defs>
+							<!-- Conexiones con el centro: aparecen al descubrir cada nodo -->
+							<path class="mapa-radio" d="M700 450 Q515 230 330 230"></path>
+							<path class="mapa-radio" d="M700 450 Q885 230 1070 230"></path>
+							<path class="mapa-radio" d="M700 450 Q885 670 1070 670"></path>
+							<path class="mapa-radio" d="M700 450 Q515 670 330 670"></path>
+							<!-- Datos que viajan del centro a cada nodo -->
+							<circle class="mapa-particula" r="6">
+								<animatemotion
+									dur="2.4s"
+									path="M700 450 Q515 230 330 230"
+									repeatcount="indefinite"
+								></animatemotion>
+							</circle>
+							<circle class="mapa-particula" r="6">
+								<animatemotion
+									dur="2.6999999999999997s"
+									path="M700 450 Q885 230 1070 230"
+									repeatcount="indefinite"
+								></animatemotion>
+							</circle>
+							<circle class="mapa-particula" r="6">
+								<animatemotion
+									dur="3.0s"
+									path="M700 450 Q885 670 1070 670"
+									repeatcount="indefinite"
+								></animatemotion>
+							</circle>
+							<circle class="mapa-particula" r="6">
+								<animatemotion
+									dur="3.3s"
+									path="M700 450 Q515 670 330 670"
+									repeatcount="indefinite"
+								></animatemotion>
+							</circle>
+							<!-- Marcas de los puntos aún sin descubrir -->
+							<circle class="mapa-marca" cx="330" cy="230" r="13"></circle>
+							<circle class="mapa-marca" cx="1070" cy="230" r="13"></circle>
+							<circle class="mapa-marca" cx="1070" cy="670" r="13"></circle>
+							<circle class="mapa-marca" cx="330" cy="670" r="13"></circle>
+							<!-- Camino que dibuja la luz -->
+							<path class="mapa-brillo" d="M700 450 C640 300 500 230 330 230" pathlength="1"></path>
+							<path class="mapa-tramo" d="M700 450 C640 300 500 230 330 230" pathlength="1"></path>
+							<path class="mapa-brillo" d="M330 230 C560 70 840 70 1070 230" pathlength="1"></path>
+							<path class="mapa-tramo" d="M330 230 C560 70 840 70 1070 230" pathlength="1"></path>
+							<path
+								class="mapa-brillo"
+								d="M1070 230 C1260 360 1260 540 1070 670"
+								pathlength="1"
+							></path>
+							<path
+								class="mapa-tramo"
+								d="M1070 230 C1260 360 1260 540 1070 670"
+								pathlength="1"
+							></path>
+							<path
+								class="mapa-brillo"
+								d="M1070 670 C840 830 560 830 330 670"
+								pathlength="1"
+							></path>
+							<path class="mapa-tramo" d="M1070 670 C840 830 560 830 330 670" pathlength="1"></path>
+							<path class="mapa-brillo" d="M330 670 C140 540 140 360 330 230" pathlength="1"></path>
+							<path class="mapa-tramo" d="M330 670 C140 540 140 360 330 230" pathlength="1"></path>
+							<!-- Luz guía y su estela -->
+							<circle class="mapa-estela" cx="700" cy="450" opacity="0.67" r="10"></circle>
+							<circle class="mapa-estela" cx="700" cy="450" opacity="0.59" r="9"></circle>
+							<circle class="mapa-estela" cx="700" cy="450" opacity="0.51" r="8"></circle>
+							<circle class="mapa-estela" cx="700" cy="450" opacity="0.43" r="7"></circle>
+							<circle class="mapa-estela" cx="700" cy="450" opacity="0.35" r="6"></circle>
+							<circle class="mapa-estela" cx="700" cy="450" opacity="0.27" r="5"></circle>
+							<circle class="mapa-estela" cx="700" cy="450" opacity="0.19" r="4"></circle>
+							<circle class="mapa-estela" cx="700" cy="450" opacity="0.11" r="3"></circle>
+							<g class="mapa-luz" transform="translate(700 450)">
+								<circle class="luz-halo" fill="url(#halo)" r="150"></circle>
+								<circle class="luz-onda" r="20"></circle>
+								<circle class="luz-nucleo" r="11"></circle>
+							</g>
+						</svg>
+						<div class="mapa-centro">
+							<img alt="" src="assets/img/nexora-icono.png" />
+							<strong data-i18n="proceso.7">A túa web</strong>
+						</div>
+						<article class="nodo nodo-izquierda" style="--x: 330px; --y: 230px">
+							<div class="nodo-cabecera">
+								<svg aria-hidden="true" class="nodo-icono" viewbox="0 0 24 24">
+									<path d="M4 5h16v14H4zM4 9h16M9 9v10"></path>
+								</svg>
+								<span class="nodo-numero">01</span>
+							</div>
+							<h3 data-i18n="proceso.8">Deseño web</h3>
+							<p data-i18n="proceso.9">
+								Acordamos o alcance e ordenamos a información para que se entenda a que te dedicas.
+							</p>
+							<div aria-hidden="true" class="demo demo-web">
+								<span data-i18n="proceso.10">Logo e cabeceira</span>
+								<span data-i18n="proceso.11">Titular claro</span>
+								<span data-i18n="proceso.12">Servizos</span>
+								<span data-i18n="proceso.13">Botón de contacto</span>
+							</div>
+							<ul class="ramas">
+								<li>
+									<strong data-i18n="proceso.14">Alcance</strong>
+									<span data-i18n="proceso.15"
+										>Páxinas, contidos e prazos acordados antes de comezar.</span
+									>
+								</li>
+								<li>
+									<strong data-i18n="proceso.16">Estrutura</strong>
+									<span data-i18n="proceso.17"
+										>Seccións ordenadas e doadas de percorrer no móbil.</span
+									>
+								</li>
+								<li>
+									<strong data-i18n="proceso.18">Desenvolvemento</strong>
+									<span data-i18n="proceso.19"
+										>Código propio con HTML, CSS, JavaScript e React.</span
+									>
+								</li>
+								<li>
+									<strong data-i18n="proceso.20">Revisións</strong>
+									<span data-i18n="proceso.21">Concretanse no orzamento antes de comezar.</span>
+								</li>
+							</ul>
+						</article>
+						<article class="nodo" style="--x: 1070px; --y: 230px">
+							<div class="nodo-cabecera">
+								<svg aria-hidden="true" class="nodo-icono" viewbox="0 0 24 24">
+									<path d="M11 4a7 7 0 1 0 0 14a7 7 0 0 0 0-14M16 16l5 5"></path>
+								</svg>
+								<span class="nodo-numero">02</span>
+							</div>
+							<h3 data-i18n="proceso.22">SEO local básico</h3>
+							<p data-i18n="proceso.23">
+								Preparamos estrutura e textos pensando en quen busca na túa zona. Nos plans que o
+								inclúen.
+							</p>
+							<div aria-hidden="true" class="demo demo-seo">
+								<span data-i18n="proceso.24">Outro resultado</span>
+								<span data-i18n="proceso.25">Outro resultado</span>
+								<span class="propio" data-i18n="proceso.26">O teu negocio · exemplo</span>
+							</div>
+							<ul class="ramas">
+								<li>
+									<strong data-i18n="proceso.27">Textos claros</strong>
+									<span data-i18n="proceso.28"
+										>Explican que fas coas palabras dos teus clientes.</span
+									>
+								</li>
+								<li>
+									<strong data-i18n="proceso.29">A túa zona</strong>
+									<span data-i18n="proceso.30"
+										>Enfoque en A Coruña e arredores, segundo o plan.</span
+									>
+								</li>
+								<li>
+									<strong data-i18n="proceso.31">Rendemento</strong>
+									<span data-i18n="proceso.32"
+										>Revisión da velocidade de carga e da experiencia.</span
+									>
+								</li>
+								<li>
+									<strong data-i18n="proceso.33">Analítica</strong>
+									<span data-i18n="proceso.34">Medición de visitas nos plans que a inclúen.</span>
+								</li>
+							</ul>
+						</article>
+						<article class="nodo" style="--x: 1070px; --y: 670px">
+							<div class="nodo-cabecera">
+								<svg aria-hidden="true" class="nodo-icono" viewbox="0 0 24 24">
+									<path d="M12 3l8 3v6c0 5-4 8-8 9c-4-1-8-4-8-9V6zM8.5 12l2.5 2.5l4.5-5"></path>
+								</svg>
+								<span class="nodo-numero">03</span>
+							</div>
+							<h3 data-i18n="proceso.35">Mantemento</h3>
+							<p data-i18n="proceso.36">
+								Opcional: revisamos formularios, ligazóns, vista móbil, certificado SSL e
+								rendemento.
+							</p>
+							<div aria-hidden="true" class="demo demo-revision">
+								<span data-i18n="proceso.37">Formularios</span>
+								<span data-i18n="proceso.38">Ligazóns</span>
+								<span data-i18n="proceso.39">Certificado SSL</span>
+								<span data-i18n="proceso.40">Rendemento</span>
+							</div>
+							<ul class="ramas">
+								<li>
+									<strong data-i18n="proceso.41">Dispoñibilidade</strong>
+									<span data-i18n="proceso.42">Supervisamos que a web siga respondendo.</span>
+								</li>
+								<li>
+									<strong data-i18n="proceso.43">Seguridade</strong>
+									<span data-i18n="proceso.44">Revisións de seguridade e do certificado SSL.</span>
+								</li>
+								<li>
+									<strong data-i18n="proceso.45">Copias</strong>
+									<span data-i18n="proceso.46"
+										>Coordinamos as copias para poder recuperar a web.</span
+									>
+								</li>
+								<li>
+									<strong data-i18n="proceso.47">Informes</strong>
+									<span data-i18n="proceso.48"
+										>Informes periódicos e atención prioritaria no plan Profesional.</span
+									>
+								</li>
+							</ul>
+						</article>
+						<article class="nodo nodo-izquierda" style="--x: 330px; --y: 670px">
+							<div class="nodo-cabecera">
+								<svg aria-hidden="true" class="nodo-icono" viewbox="0 0 24 24">
+									<path d="M4 5h16v11H9l-5 4zM8 10h8"></path>
+								</svg>
+								<span class="nodo-numero">04</span>
+							</div>
+							<h3 data-i18n="proceso.49">Contactos</h3>
+							<p data-i18n="proceso.50">
+								Facilitamos que quen te visita poida escribirche, pedir cita ou solicitar un
+								orzamento.
+							</p>
+							<div aria-hidden="true" class="demo demo-avisos">
+								<span data-i18n="proceso.51">Nova consulta por formulario</span>
+								<span data-i18n="proceso.52">Solicitude de cita</span>
+								<span data-i18n="proceso.53">Petición de orzamento</span>
+							</div>
+							<ul class="ramas">
+								<li>
+									<strong data-i18n="proceso.54">Formulario</strong>
+									<span data-i18n="proceso.55">Probado para que as consultas che cheguen.</span>
+								</li>
+								<li>
+									<strong data-i18n="proceso.56">Localización</strong>
+									<span data-i18n="proceso.57">Un mapa para que saiban onde atoparte.</span>
+								</li>
+								<li>
+									<strong data-i18n="proceso.58">Reservas</strong>
+									<span data-i18n="proceso.59"
+										>Solicitudes de cita nos proxectos que as inclúen.</span
+									>
+								</li>
+								<li>
+									<strong data-i18n="proceso.60">Orzamentos</strong>
+									<span data-i18n="proceso.61">Peticións directas desde a túa propia web.</span>
+								</li>
+							</ul>
+						</article>
+					</div>
+				</div>
+			</section>
+			<!-- Planes de desarrollo -->
+			<section id="precios">
+				<div class="contenedor">
+					<p class="antetitulo" data-i18n="precios.1">Desenvolvemento web</p>
+					<h2 class="aparece" data-i18n="precios.2">Escolle como <em>comezar.</em></h2>
+					<div class="planes">
+						<article class="plan aparece">
+							<h3 data-i18n="precios.3">Presentación</h3>
+							<div class="precio">250 €</div>
+							<p class="plan-nota" data-i18n="precios.4">+ IVE</p>
+							<ul>
+								<li data-i18n="precios.5">Ata 4 páxinas ou seccións</li>
+								<li data-i18n="precios.6">Deseño adaptado ao móbil</li>
+								<li data-i18n="precios.7">Formulario de contacto</li>
+								<li data-i18n="precios.8">Mapa</li>
+								<li data-i18n="precios.9">SEO básico</li>
+							</ul>
+							<a class="boton" data-i18n="precios.10" href="#contacto">Interésame</a>
+						</article>
+						<article class="plan destacado aparece">
+							<span class="plan-etiqueta" data-i18n="precios.11">Máis vendido</span>
+							<h3 data-i18n="precios.12">Profesional</h3>
+							<p class="plan-lema" data-i18n="precios.13">
+								Deseño personalizado, SEO local e analítica nun só plan
+							</p>
+							<div class="precio">430 €</div>
+							<p class="plan-nota" data-i18n="precios.14">+ IVE</p>
+							<ul>
+								<li data-i18n="precios.15">Ata 6 páxinas</li>
+								<li data-i18n="precios.16">Deseño personalizado</li>
+								<li data-i18n="precios.17">SEO local básico</li>
+								<li data-i18n="precios.18">Formularios e analítica</li>
+							</ul>
+							<a class="boton boton-destacado" data-i18n="precios.19" href="#contacto"
+								>Quero este plan →</a
+							>
+						</article>
+						<article class="plan aparece">
+							<h3 data-i18n="precios.20">Avanzada</h3>
+							<div class="precio">690 €</div>
+							<p class="plan-nota" data-i18n="precios.21">+ IVE</p>
+							<ul>
+								<li data-i18n="precios.22">Ata 10 páxinas</li>
+								<li data-i18n="precios.23">Reservas ou orzamentos</li>
+								<li data-i18n="precios.24">Integracións sinxelas</li>
+							</ul>
+							<a class="boton" data-i18n="precios.25" href="#contacto">Interésame</a>
+						</article>
+					</div>
+					<p class="condiciones" data-i18n="precios.26">
+						Prezos base sen IVE, que se engade na factura ao tipo legal vixente. Alcance, contidos,
+						prazos e revisións concretanse no orzamento antes de comezar. O dominio, o hosting, as
+						licenzas e os servizos externos contrátaos e págaos o cliente, salvo acordo escrito.
+					</p>
+				</div>
+			</section>
+			<!-- Planes de mantenimiento -->
+			<section>
+				<div class="contenedor">
+					<p class="antetitulo" data-i18n="seccion6.1">Mantemento opcional</p>
+					<h2 class="aparece" data-i18n="seccion6.2">A túa web, <em>sempre coidada.</em></h2>
+					<div class="planes">
+						<article class="plan aparece">
+							<h3 data-i18n="seccion6.3">Básico</h3>
+							<div class="precio">20 €<small data-i18n="seccion6.4">/mes</small></div>
+							<p class="plan-nota" data-i18n="seccion6.5">+ IVE · mínimo 12 meses</p>
+							<ul>
+								<li data-i18n="seccion6.6">Supervisión de dispoñibilidade</li>
+								<li data-i18n="seccion6.7">Comprobacións básicas</li>
+								<li data-i18n="seccion6.8">Revisión mensual de formularios</li>
+								<li data-i18n="seccion6.9">Aviso de incidencias</li>
+							</ul>
+							<a class="boton" data-i18n="seccion6.10" href="#contacto">Interésame</a>
+						</article>
+						<article class="plan destacado aparece">
+							<span class="plan-etiqueta" data-i18n="seccion6.11">Máis vendido</span>
+							<h3 data-i18n="seccion6.12">Estándar</h3>
+							<p class="plan-lema" data-i18n="seccion6.13">
+								Seguridade, SSL e copias cubertas cada mes
+							</p>
+							<div class="precio">30 €<small data-i18n="seccion6.14">/mes</small></div>
+							<p class="plan-nota" data-i18n="seccion6.15">+ IVE · mínimo 12 meses</p>
+							<ul>
+								<li data-i18n="seccion6.16">Todo o do plan Básico</li>
+								<li data-i18n="seccion6.17">Revisión de seguridade</li>
+								<li data-i18n="seccion6.18">Comprobación de SSL e dependencias</li>
+								<li data-i18n="seccion6.19">Coordinación de copias</li>
+							</ul>
+							<a class="boton boton-destacado" data-i18n="seccion6.20" href="#contacto"
+								>Quero este plan →</a
+							>
+						</article>
+						<article class="plan aparece">
+							<h3 data-i18n="seccion6.21">Profesional</h3>
+							<div class="precio">60 €<small data-i18n="seccion6.22">/mes</small></div>
+							<p class="plan-nota" data-i18n="seccion6.23">+ IVE · mínimo 12 meses</p>
+							<ul>
+								<li data-i18n="seccion6.24">Todo o do plan Estándar</li>
+								<li data-i18n="seccion6.25">Supervisión máis frecuente</li>
+								<li data-i18n="seccion6.26">Revisión de rendemento</li>
+								<li data-i18n="seccion6.27">Informes periódicos</li>
+								<li data-i18n="seccion6.28">Atención prioritaria</li>
+							</ul>
+							<a class="boton" data-i18n="seccion6.29" href="#contacto">Interésame</a>
+						</article>
+					</div>
+					<p class="condiciones" data-i18n="seccion6.30">
+						Contratación mínima de 12 meses, coa cota facturada mensualmente. Prezos base sen IVE. O
+						mantemento non inclúe cambios de textos, imaxes ou deseño, nin novas seccións ou
+						funcionalidades: estes traballos orzamentanse á parte.
+					</p>
+				</div>
+			</section>
+			<!-- Preguntas frecuentes -->
+			<section>
+				<div class="contenedor preguntas">
+					<div class="aparece">
+						<p class="antetitulo" data-i18n="seccion7.1">Dúbidas frecuentes</p>
+						<h2 data-i18n="seccion7.2">Claro desde <em>o principio.</em></h2>
+						<p data-i18n="seccion7.3">
+							O máis habitual antes de comezar. Se non atopas a túa dúbida, escríbenos.
+						</p>
+						<div class="faq-ayuda">
+							<strong data-i18n="seccion7.4">Outra pregunta?</strong>
+							<span data-i18n="seccion7.5">Respondémosche sen compromiso.</span>
+							<a class="boton" data-i18n="seccion7.6" href="#contacto">Preguntar agora</a>
+						</div>
+					</div>
+					<div class="aparece faq">
+						<div
+							aria-label="Filtrar preguntas por tema"
+							class="faq-filtros"
+							data-i18n-attr="aria-label:seccion7.7.aria-label"
+							role="group"
+						>
+							<button
+								class="faq-filtro activo"
+								data-filtro="todas"
+								data-i18n="seccion7.8"
+								type="button"
+							>
+								Todas
+							</button>
+							<button class="faq-filtro" data-filtro="precios" data-i18n="seccion7.9" type="button">
+								Prezos
+							</button>
+							<button
+								class="faq-filtro"
+								data-filtro="mantenimiento"
+								data-i18n="seccion7.10"
+								type="button"
+							>
+								Mantemento
+							</button>
+							<button
+								class="faq-filtro"
+								data-filtro="proyecto"
+								data-i18n="seccion7.11"
+								type="button"
+							>
+								Proxecto
+							</button>
+						</div>
+						<div class="faq-lista">
+							<details class="faq-item" data-tema="precios">
+								<summary data-i18n="seccion7.12">Os prezos inclúen o IVE?</summary>
+								<p data-i18n="seccion7.13">
+									Non. Son prezos base e o IVE engádese na factura ao tipo legal vixente.
+								</p>
+							</details>
+							<details class="faq-item" data-tema="precios">
+								<summary data-i18n="seccion7.14">Quen paga o dominio e o hosting?</summary>
+								<p data-i18n="seccion7.15">
+									Contrátaos e págaos o cliente, que conserva a súa titularidade, salvo acordo
+									escrito diferente.
+								</p>
+							</details>
+							<details class="faq-item" data-tema="precios">
+								<summary data-i18n="seccion7.16">Que inclúe a web de presentación?</summary>
+								<p data-i18n="seccion7.17">
+									Ata 4 páxinas ou seccións, deseño adaptado ao móbil, formulario de contacto, mapa
+									e SEO básico.
+								</p>
+							</details>
+							<details class="faq-item" data-tema="mantenimiento">
+								<summary data-i18n="seccion7.18">É obrigatorio o mantemento?</summary>
+								<p data-i18n="seccion7.19">
+									Non, é opcional. Se o contratas, a permanencia mínima é de 12 meses, con
+									facturación mensual.
+								</p>
+							</details>
+							<details class="faq-item" data-tema="mantenimiento">
+								<summary data-i18n="seccion7.20">O mantemento inclúe cambios na web?</summary>
+								<p data-i18n="seccion7.21">
+									Non. Os cambios de textos, imaxes ou deseño e as novas seccións ou funcionalidades
+									orzamentanse á parte.
+								</p>
+							</details>
+							<details class="faq-item" data-tema="proyecto">
+								<summary data-i18n="seccion7.22">Canto se tarda e cantas revisións hai?</summary>
+								<p data-i18n="seccion7.23">
+									O alcance, os contidos, os prazos e as revisións concretanse no orzamento antes de
+									comezar.
+								</p>
+							</details>
+							<details class="faq-item" data-tema="proyecto">
+								<summary data-i18n="seccion7.24">Garantides clientes?</summary>
+								<p data-i18n="seccion7.25">
+									Non se pode garantir. Os resultados dependen tamén da demanda e da túa oferta.
+								</p>
+							</details>
+						</div>
+					</div>
+				</div>
+			</section>
+			<!-- Contacto -->
+			<section class="contacto" id="contacto">
+				<div class="contenedor contacto-rejilla">
+					<div class="aparece">
+						<p class="antetitulo" data-i18n="contacto.1">Contacto</p>
+						<h2 data-i18n="contacto.2">O teu proxecto pode <em>comezar aquí.</em></h2>
+						<p data-i18n="contacto.3">
+							Pide unha revisión inicial da túa web ou presenza dixital, sen compromiso.
+						</p>
+						<ol class="contacto-pasos">
+							<li>
+								<strong data-i18n="contacto.4">Cóntasme</strong
+								><span data-i18n="contacto.5">Que fas e que precisas.</span>
+							</li>
+							<li>
+								<strong data-i18n="contacto.6">Revísoo</strong
+								><span data-i18n="contacto.7">Analizo o teu caso con calma.</span>
+							</li>
+							<li>
+								<strong data-i18n="contacto.8">Propóñoche</strong
+								><span data-i18n="contacto.9">Alcance, prazo e prezo claros.</span>
+							</li>
+						</ol>
+					</div>
+					<form class="formulario aparece">
+						<h3 data-i18n="contacto.10">Falamos?</h3>
+						<label
+							><span data-i18n="contacto.11">O teu nome</span
+							><input
+								autocomplete="name"
+								data-i18n-attr="placeholder:contacto.12.placeholder"
+								name="n"
+								placeholder="Ex. María"
+						/></label>
+						<label
+							><span data-i18n="contacto.13">O teu teléfono *</span
+							><input
+								autocomplete="tel"
+								data-i18n-attr="placeholder:contacto.14.placeholder"
+								name="t"
+								placeholder="Ex. 600 000 000"
+								required=""
+								type="tel"
+						/></label>
+						<label
+							><span data-i18n="contacto.15">Que che interesa?</span
+							><select name="s">
+								<option data-i18n="contacto.16">Web de presentación</option>
+								<option data-i18n="contacto.17">Web profesional</option>
+								<option data-i18n="contacto.18">Web avanzada</option>
+								<option data-i18n="contacto.19">Mantemento da miña web</option>
+								<option data-i18n="contacto.20">Aínda non o teño claro</option>
+							</select></label
+						>
+						<label
+							><span data-i18n="contacto.21">Cóntame o teu proxecto</span
+							><textarea
+								data-i18n-attr="placeholder:contacto.22.placeholder"
+								name="m"
+								placeholder="O teu negocio, que queres conseguir…"
+								rows="3"
+							></textarea>
+						</label>
+						<button class="boton" data-i18n="contacto.23">Pedir revisión gratuíta</button>
+						<p class="formulario-nota" data-i18n="contacto.24">
+							Usaremos os teus datos só para respondercho. <mark>[ligazón a privacidade]</mark>
+						</p>
+					</form>
+				</div>
+			</section>
+		</main>
+		<!-- Pie de página -->
+		<footer class="pie">
+			<div class="contenedor">
+				<div class="pie-rejilla">
+					<!-- Marca -->
+					<div class="pie-marca">
+						<span class="pie-logo"
+							><img alt="NEXORA" data-i18n-attr="alt:pie.1.alt" src="assets/img/nexora-logo.png"
+						/></span>
+						<p data-i18n="pie.2">
+							Desenvolvemento e mantemento web para negocios de A Coruña e arredores.
+						</p>
+					</div>
+					<!-- Enlaces -->
+					<nav
+						aria-label="Seccións da web"
+						class="pie-columna"
+						data-i18n-attr="aria-label:pie.3.aria-label"
+					>
+						<h3 data-i18n="pie.4">Seccións</h3>
+						<ul>
+							<li><a data-i18n="pie.5" href="#inicio">Inicio</a></li>
+							<li><a data-i18n="pie.6" href="#quien-soy">Quen son</a></li>
+							<li><a data-i18n="pie.7" href="#servicios">Servizos</a></li>
+							<li><a data-i18n="pie.8" href="#trabajos">Proxectos</a></li>
+							<li><a data-i18n="pie.9" href="#precios">Prezos</a></li>
+						</ul>
+					</nav>
+					<!-- Contacto directo -->
+					<div class="pie-columna">
+						<h3 data-i18n="pie.10">Contacto</h3>
+						<ul>
+							<li class="pie-dato"><span data-i18n="pie.11">Nome</span>Gabriel</li>
+							<li class="pie-dato">
+								<span data-i18n="pie.12">Teléfono</span>
+								<a href="tel:+34623262118">623 262 118</a>
+							</li>
+							<li class="pie-dato">
+								<span data-i18n="pie.13">Correo</span>
+								<a href="mailto:gabriel.v.a.dev@gmail.com">gabriel.v.a.dev@gmail.com</a>
+							</li>
+						</ul>
+						<a class="boton" data-i18n="pie.14" href="#contacto">Pedir unha revisión</a>
+					</div>
+				</div>
+				<!-- Franja legal -->
+				<div class="pie-legal">
+					<p data-i18n="pie.15">
+						© 2026 NEXORA · <mark>[titular e NIF]</mark> · <mark>[textos legais]</mark>
+					</p>
+					<a data-i18n="pie.16" href="#inicio">Volver arriba ↑</a>
+				</div>
+			</div>
+		</footer>
+		<!-- Interacciones -->
+		<script src="js/scripts.js"></script>
+	</body>
+</html>
